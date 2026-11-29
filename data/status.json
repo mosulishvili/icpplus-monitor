@@ -25,7 +25,20 @@
         "[18:44:04] Selecting province 'Barcelona'...",
         "[18:44:24] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x648584641f7a <unknown>\n#1 0x648583e35935 <unknown>\n#2 0x648583e76dd1 <unknown>\n#3 0x648583e76fc1 <unknown>\n#4 0x648583eb5464 <unknown>\n#5 0x648583eb3ae3 <unknown>\n#6 0x648583eb33f1 <unknown>\n#7 0x648583e6dc27 <unknown>\n#8 0x648583e6cf3e <unknown>\n#9 0x648583e6da11 <unknown>\n#10 0x64858460392c <unknown>\n#11 0x64858460216b <unknown>\n#12 0x6485845ece15 <unknown>\n#13 0x648584602d9a <unknown>\n#14 0x6485845d52d9 <unknown>\n#15 0x64858462b648 <unknown>\n#16 0x64858462b7e5 <unknown>\n#17 0x648584640812 <unknown>\n#18 0x758a580abdeb <unknown>\n#19 0x758a5813f4dc <unknown>\n"
       ]
+    },
+    "zaza_huellas_bcn": {
+      "name": "Zaza Huellas Barcelona",
+      "province": "Barcelona",
+      "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
+      "status": "error",
+      "url": null,
+      "last_check": "2026-11-29T23:31:01+00:00",
+      "logs": [
+        "[23:30:27] Opening ICPPLUS home page...",
+        "[23:30:41] Selecting province 'Barcelona'...",
+        "[23:31:01] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x58229f024f7a <unknown>\n#1 0x58229e818935 <unknown>\n#2 0x58229e859dd1 <unknown>\n#3 0x58229e859fc1 <unknown>\n#4 0x58229e898464 <unknown>\n#5 0x58229e896ae3 <unknown>\n#6 0x58229e8963f1 <unknown>\n#7 0x58229e850c27 <unknown>\n#8 0x58229e84ff3e <unknown>\n#9 0x58229e850a11 <unknown>\n#10 0x58229efe692c <unknown>\n#11 0x58229efe516b <unknown>\n#12 0x58229efcfe15 <unknown>\n#13 0x58229efe5d9a <unknown>\n#14 0x58229efb82d9 <unknown>\n#15 0x58229f00e648 <unknown>\n#16 0x58229f00e7e5 <unknown>\n#17 0x58229f023812 <unknown>\n#18 0x733d254abdeb <unknown>\n#19 0x733d2553f4dc <unknown>\n"
+      ]
     }
   },
-  "last_run": "2026-11-29T18:44:27+00:00"
+  "last_run": "2026-11-29T23:31:03+00:00"
 }
