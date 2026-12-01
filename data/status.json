@@ -32,13 +32,12 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2026-11-30T16:03:54+00:00",
+      "last_check": "2026-12-01T06:55:42+00:00",
       "logs": [
-        "[16:03:16] Opening ICPPLUS home page...",
-        "[16:03:34] Selecting province 'Barcelona'...",
-        "[16:03:54] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x61cc292ccf7a <unknown>\n#1 0x61cc28ac0935 <unknown>\n#2 0x61cc28b01dd1 <unknown>\n#3 0x61cc28b01fc1 <unknown>\n#4 0x61cc28b40464 <unknown>\n#5 0x61cc28b3eae3 <unknown>\n#6 0x61cc28b3e3f1 <unknown>\n#7 0x61cc28af8c27 <unknown>\n#8 0x61cc28af7f3e <unknown>\n#9 0x61cc28af8a11 <unknown>\n#10 0x61cc2928e92c <unknown>\n#11 0x61cc2928d16b <unknown>\n#12 0x61cc29277e15 <unknown>\n#13 0x61cc2928dd9a <unknown>\n#14 0x61cc292602d9 <unknown>\n#15 0x61cc292b6648 <unknown>\n#16 0x61cc292b67e5 <unknown>\n#17 0x61cc292cb812 <unknown>\n#18 0x7f35facabdeb <unknown>\n#19 0x7f35fad3f4dc <unknown>\n"
+        "[06:54:42] Opening ICPPLUS home page...",
+        "[06:55:42] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.002\n  (Session info: chrome=158.0.8127.36)\nStacktrace:\n#0 0x5cda22a6af7a <unknown>\n#1 0x5cda2225e935 <unknown>\n#2 0x5cda2224e6dd <unknown>\n#3 0x5cda2224e44e <unknown>\n#4 0x5cda2224ca2c <unknown>\n#5 0x5cda2224cfaf <unknown>\n#6 0x5cda222585e6 <unknown>\n#7 0x5cda22269830 <unknown>\n#8 0x5cda2226f66b <unknown>\n#9 0x5cda2224d8c7 <unknown>\n#10 0x5cda2224d5e8 <unknown>\n#11 0x5cda222696f3 <unknown>\n#12 0x5cda222dc33d <unknown>\n#13 0x5cda22296c27 <unknown>\n#14 0x5cda22295f3e <unknown>\n#15 0x5cda22296a11 <unknown>\n#16 0x5cda22a2c92c <unknown>\n#17 0x5cda22a2b16b <unknown>\n#18 0x5cda22a15e15 <unknown>\n#19 0x5cda22a2bd9a <unknown>\n#20 0x5cda229fe2d9 <unknown>\n#21 0x5cda22a54648 <unknown>\n#22 0x5cda22a547e5 <unknown>\n#23 0x5cda22a69812 <unknown>\n#24 0x79c7a18abdeb <unknown>\n#25 0x79c7a193f4dc <unknown>\n"
       ]
     }
   },
-  "last_run": "2026-11-30T16:03:57+00:00"
+  "last_run": "2026-12-01T06:55:44+00:00"
 }
