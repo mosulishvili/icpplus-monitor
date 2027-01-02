@@ -32,12 +32,13 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2027-01-01T22:17:30+00:00",
+      "last_check": "2027-01-02T02:50:30+00:00",
       "logs": [
-        "[22:16:30] Opening ICPPLUS home page...",
-        "[22:17:30] Browser/WebDriver error: Message: timeout: Timed out receiving message from renderer: -0.001\n  (Session info: chrome=159.0.8154.58)\nStacktrace:\n#0 0x55d70b07beaa <unknown>\n#1 0x55d70a8bfb15 <unknown>\n#2 0x55d70a8af75d <unknown>\n#3 0x55d70a8af4ce <unknown>\n#4 0x55d70a8ada6b <unknown>\n#5 0x55d70a8adfef <unknown>\n#6 0x55d70a8b98c6 <unknown>\n#7 0x55d70a8cab30 <unknown>\n#8 0x55d70a8ae927 <unknown>\n#9 0x55d70a8ae648 <unknown>\n#10 0x55d70a8ca9fd <unknown>\n#11 0x55d70a93d23e <unknown>\n#12 0x55d70a8f8ec7 <unknown>\n#13 0x55d70a8f81df <unknown>\n#14 0x55d70a8f8cb1 <unknown>\n#15 0x55d70b03647c <unknown>\n#16 0x55d70b03e5fb <unknown>\n#17 0x55d70b027968 <unknown>\n#18 0x55d70b03f22e <unknown>\n#19 0x55d70b00f8e9 <unknown>\n#20 0x55d70b066758 <unknown>\n#21 0x55d70b0668f9 <unknown>\n#22 0x55d70b07a53e <unknown>\n#23 0x7f94e18abf2b <unknown>\n#24 0x7f94e193f65c <unknown>\n"
+        "[02:49:56] Opening ICPPLUS home page...",
+        "[02:50:10] Selecting province 'Barcelona'...",
+        "[02:50:30] Browser/WebDriver error: Message: \nStacktrace:\n#0 0x56535b6a8eaa <unknown>\n#1 0x56535aeecb15 <unknown>\n#2 0x56535af2f141 <unknown>\n#3 0x56535af2f341 <unknown>\n#4 0x56535af6c474 <unknown>\n#5 0x56535af6aae3 <unknown>\n#6 0x56535af6a2f9 <unknown>\n#7 0x56535af25ec7 <unknown>\n#8 0x56535af251df <unknown>\n#9 0x56535af25cb1 <unknown>\n#10 0x56535b66347c <unknown>\n#11 0x56535b66b5fb <unknown>\n#12 0x56535b654968 <unknown>\n#13 0x56535b66c22e <unknown>\n#14 0x56535b63c8e9 <unknown>\n#15 0x56535b693758 <unknown>\n#16 0x56535b6938f9 <unknown>\n#17 0x56535b6a753e <unknown>\n#18 0x7f94b60abf2b <unknown>\n#19 0x7f94b613f65c <unknown>\n"
       ]
     }
   },
-  "last_run": "2027-01-01T22:17:32+00:00"
+  "last_run": "2027-01-02T02:50:32+00:00"
 }
